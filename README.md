@@ -186,22 +186,6 @@ Then reference it:
 
 ------------------------------------------------------------------------
 
-# 📁 Suggested Repository Structure
-
-``` text
-linkedin-ai-content-publisher/
-│
-├── README.md
-├── LICENSE
-├── workflow/
-│   └── Linkedin multiple Auto-post.json
-├── assets/
-│   └── workflow-overview.png
-└── screenshots/
-```
-
-------------------------------------------------------------------------
-
 # 🚀 Future Roadmap
 
 -   Multi-language content
