@@ -31,40 +31,8 @@ Sheets](https://img.shields.io/badge/Google%20Sheets-CMS-34A853?style=for-the-ba
 
 # 🏗 Workflow Overview
 
-``` text
-Schedule Trigger
-      │
-      ▼
-Google Sheets (Ready Posts)
-      │
-      ▼
-Generate LinkedIn Post (GPT-4.1)
-      │
-      ▼
-Quality Validation
-      │
-      ▼
-HTML Email Formatting
-      │
-      ▼
-Email Approval
- ┌────┴────┐
- │         │
- ▼         ▼
-Reject   Approved
- │         │
- ▼         ▼
-Update   Image Processing
-Status       │
-             ▼
-      Generate / Download Image
-             │
-             ▼
-     Publish to LinkedIn
-             │
-             ▼
- Update Google Sheet Status
-```
+<img width="870" height="3155" alt="image" src="https://github.com/user-attachments/assets/b94c25a2-371b-4ea7-ad90-b178ca1724d0" />
+
 
 ------------------------------------------------------------------------
 
